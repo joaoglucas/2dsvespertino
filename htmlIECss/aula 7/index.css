@@ -1,0 +1,104 @@
+/* Reset básico para remover espaços padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Helvetica, sans-serif;
+    background-color: #f0f4f8; /* Fundo cinza bem claro e limpo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container mais largo e com mais padding para ficar "afastado" */
+.main-container {
+    background-color: #ffffff;
+    width: 400px;
+    padding: 40px; /* Mais espaço interno */
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Sombra bem suave */
+}
+
+/* Ajuste da imagem img.jpg */
+.image-box {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.image-box img {
+    max-width: 120px;
+    border-radius: 50%; /* Se for logo circular */
+}
+
+.title {
+    text-align: center;
+    color: #333;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+/* Espaçamento entre os campos (O que deixa o visual Clean) */
+.form-group {
+    margin-bottom: 22px; 
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #666;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+input {
+    width: 100%;
+    padding: 14px; /* Inputs mais altos e confortáveis */
+    border: 1px solid #e1e8ed;
+    border-radius: 10px;
+    background-color: #f9fbff;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #007bff;
+    background-color: #fff;
+}
+
+/* Botão Clean */
+.btn-send {
+    width: 100%;
+    padding: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-send:hover {
+    background-color: #0056b3;
+}
+
+/* Caixa de resultado discreta */
+.result-display {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    text-align: center;
+    color: #777;
+    font-size: 0.9rem;
+    border: 1px dashed #ddd;
+}

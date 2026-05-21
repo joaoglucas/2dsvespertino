@@ -1,0 +1,16 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.pai{
+    width: 100%;
+    padding: 20px;
+    background-color: darkgray;
+}
+
+.filho{
+    padding: 30px;
+    margin: 10px 0px;
+    background-color: orange;
+}

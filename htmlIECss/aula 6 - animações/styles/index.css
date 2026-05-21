@@ -1,0 +1,61 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+:root{
+    --corPrimaria: #000000;
+    --corSecundaria: #4f5083;
+    -corLink: #030b7c;
+    --corTexto: #fff;
+
+
+}
+
+header{
+    width: 100%;
+    padding: 10px 0px;
+    background-color: var(--corPrimaria);
+}
+
+#botaoAnima{
+    padding: 5px;
+    margin: 10px;
+    background-color: var(--corSecundaria);
+    color: var(--corPrimaria);
+    border: none;
+
+}
+
+#botaoAnima:hover{
+    background-color: var(--corSecundaria);
+    color: var(--corPrimaria);
+    padding: 10px;
+}
+
+@keyframes teste {
+    0%{
+        width: 150px;
+        height: 150px;
+    }
+    20%{
+        border-radius: 100%;
+    }
+    40%{
+        margin-top: 30px;
+    }
+    100%{
+        margin-top: 0%;
+        width: 200%;
+        height: 200px;
+        border-radius: 0%;
+    }
+}
+
+#caixa{
+    width: 200px;
+    height: 200px;
+    animation-name: teste;
+    animation-duration: 3s;
+    background-color: var(--corSecundaria);
+}
